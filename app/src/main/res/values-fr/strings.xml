@@ -1107,4 +1107,15 @@
     <string name="example_source_bundled">Traduction incluse</string>
     <string name="example_model_unavailable">Modèle indisponible : %1$s</string>
     <string name="example_retry_model">Réessayer avec le modèle</string>
+
+    <!-- Store-independent transition notice and backup migration guide. -->
+    <string name="zabankhan_title">Continuez avec Zabankhan</string>
+    <string name="zabankhan_message">FrenchReader reste disponible et gratuit, mais ne recevra plus de nouvelles fonctionnalités. Les nouveautés seront développées dans Zabankhan. Découvrez Zabankhan et Zabankhan Dictionary sur Cafe Bazaar.</string>
+    <string name="zabankhan_download">Obtenir Zabankhan</string>
+    <string name="zabankhan_dictionary_download">Obtenir Zabankhan Dictionary</string>
+    <string name="zabankhan_migration_title">Transférer vos données</string>
+    <string name="zabankhan_migration_steps">1. Dans FrenchReader, ouvrez Paramètres → Sauvegarde et enregistrez une sauvegarde locale ZIP. Activez la sauvegarde des fichiers PDF si vous souhaitez les transférer.\n\n2. Installez Zabankhan et choisissez l’option d’importation de sauvegarde FrenchReader dans ses paramètres. Sélectionnez le fichier ZIP enregistré.\n\n3. Vérifiez vos textes, votre vocabulaire et votre historique de révision dans Zabankhan avant de désinstaller FrenchReader. Conservez la sauvegarde.\n\nLes paramètres de l’application ne sont pas transférés. Les PDF doivent être inclus dans la sauvegarde pour être transférés.</string>
+    <string name="zabankhan_close">Compris</string>
+    <string name="zabankhan_link_failed">Aucune application ne peut ouvrir ce lien.</string>
+    <string name="zabankhan_migration_hide">Masquer le guide de transfert</string>
 </resources>

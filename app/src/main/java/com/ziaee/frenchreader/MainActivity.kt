@@ -42,6 +42,7 @@ import com.ziaee.frenchreader.studylog.StudyLogEntryScreen
 import com.ziaee.frenchreader.studylog.StudyLogScreen
 import com.ziaee.frenchreader.studylog.StudySourcesScreen
 import com.ziaee.frenchreader.ui.AboutScreen
+import com.ziaee.frenchreader.ui.ZabankhanAnnouncementHost
 import com.ziaee.frenchreader.ui.AutoUpdatePrompt
 import com.ziaee.frenchreader.ui.DatasetScreen
 import com.ziaee.frenchreader.ui.ReadingScreen
@@ -93,7 +94,7 @@ class MainActivity : AppCompatActivity() {
             FrenchReaderTheme(themeMode = AppearanceState.themeMode) {
                 Surface(modifier = Modifier.fillMaxSize()) {
                     AppNavHost()
-                    AutoUpdatePrompt()
+                    ZabankhanAnnouncementHost { AutoUpdatePrompt() }
                 }
             }
         }

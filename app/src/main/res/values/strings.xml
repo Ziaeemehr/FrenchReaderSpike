@@ -1107,4 +1107,15 @@
     <string name="example_source_bundled">Included translation</string>
     <string name="example_model_unavailable">Model unavailable: %1$s</string>
     <string name="example_retry_model">Retry with model</string>
+
+    <!-- Store-independent transition notice and backup migration guide. -->
+    <string name="zabankhan_title">Continue with Zabankhan</string>
+    <string name="zabankhan_message">FrenchReader remains active and free, but will no longer receive new features. New features will be developed in Zabankhan. Discover Zabankhan and Zabankhan Dictionary on Cafe Bazaar.</string>
+    <string name="zabankhan_download">Get Zabankhan</string>
+    <string name="zabankhan_dictionary_download">Get Zabankhan Dictionary</string>
+    <string name="zabankhan_migration_title">Transfer your information</string>
+    <string name="zabankhan_migration_steps">1. In FrenchReader, open Settings → Backup and save a local ZIP backup. Enable PDF file backup first if you want to transfer your PDFs.\n\n2. Install Zabankhan, open its Settings and choose the FrenchReader backup import option. Select the ZIP file you saved.\n\n3. Check your texts, vocabulary and review history in Zabankhan before uninstalling FrenchReader. Keep the backup file.\n\nApp settings are not transferred. PDF files can only be transferred if included in the backup.</string>
+    <string name="zabankhan_close">Got it</string>
+    <string name="zabankhan_link_failed">No app is available to open this link.</string>
+    <string name="zabankhan_migration_hide">Hide transfer guide</string>
 </resources>

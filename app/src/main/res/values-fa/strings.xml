@@ -1104,4 +1104,15 @@
     <string name="example_source_bundled">ترجمهٔ همراه برنامه</string>
     <string name="example_model_unavailable">مدل در دسترس نبود: %1$s</string>
     <string name="example_retry_model">دوباره با مدل</string>
+
+    <!-- Store-independent transition notice and backup migration guide. -->
+    <string name="zabankhan_title">ادامهٔ مسیر با زبان‌خوان</string>
+    <string name="zabankhan_message">فرانسه‌خوان همچنان فعال و رایگان باقی می‌ماند، اما دیگر امکانات جدید دریافت نمی‌کند. امکانات جدید در زبان‌خوان توسعه داده می‌شوند. زبان‌خوان و دیکشنری زبان‌خوان را از کافه‌بازار دریافت کنید.</string>
+    <string name="zabankhan_download">دریافت زبان‌خوان</string>
+    <string name="zabankhan_dictionary_download">دریافت دیکشنری زبان‌خوان</string>
+    <string name="zabankhan_migration_title">راهنمای انتقال اطلاعات</string>
+    <string name="zabankhan_migration_steps">۱. در فرانسه‌خوان به تنظیمات ← پشتیبان‌گیری بروید و یک نسخهٔ پشتیبان محلی ZIP ذخیره کنید. برای انتقال پی‌دی‌اف‌ها، ابتدا گزینهٔ پشتیبان از فایل‌های پی‌دی‌اف را روشن کنید.\n\n۲. زبان‌خوان را نصب کنید و در تنظیمات آن، گزینهٔ ورود پشتیبان فرانسه‌خوان را انتخاب کنید. فایل ZIP ذخیره‌شده را باز کنید.\n\n۳. پیش از حذف فرانسه‌خوان، متن‌ها، لغت‌ها و سوابق مرور خود را در زبان‌خوان بررسی کنید. فایل پشتیبان را نگه دارید.\n\nتنظیمات برنامه منتقل نمی‌شوند. انتقال پی‌دی‌اف‌ها به وجودشان در فایل پشتیبان وابسته است.</string>
+    <string name="zabankhan_close">متوجه شدم</string>
+    <string name="zabankhan_link_failed">برنامه‌ای برای باز کردن این پیوند پیدا نشد.</string>
+    <string name="zabankhan_migration_hide">بستن راهنمای انتقال</string>
 </resources>

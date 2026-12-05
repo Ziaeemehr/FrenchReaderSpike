@@ -142,6 +142,7 @@ fun SettingsScreen(
                 Spacer(Modifier.width(8.dp))
                 Text(stringResource(R.string.help_guides_title))
             }
+            ZabankhanAnnouncementEntry()
             SettingsTabRow(tabTitles = tabTitles, selectedTab = selectedTab, onSelect = { selectedTab = it })
             Column(
                 Modifier.fillMaxWidth().weight(1f).verticalScroll(rememberScrollState())
